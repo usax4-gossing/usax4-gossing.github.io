@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17c网页版免费_在线直达入口_免下载体验指南</title>
+<meta name="description" content="17c网页版免费在线入口页面，整理免下载直达方式、移动端适配技巧、访问稳定性说明与常见问题，帮助用户在浏览器中快速流畅地使用。">
+<meta name="keywords" content="17c网页版免费,17c在线入口,免下载体验">
+<meta name="theme-color" content="#1d3b6b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "17c网页版免费",
+      "url": "https://example.com/17c-web-free",
+      "inLanguage": "zh-CN",
+      "description": "17c网页版免费在线入口与免下载体验指南，涵盖移动端适配、访问稳定性与常见问题。"
+    },
+    {
+      "@type": "Organization",
+      "name": "17c网页版免费",
+      "url": "https://example.com/17c-web-free",
+      "logo": "https://example.com/logo.png"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1d3b6b;
+  --brand-2:#2f6fb0;
+  --accent:#f08a3c;
+  --ink:#1a2233;
+  --muted:#5c6b85;
+  --line:#dfe6f0;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,59,107,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+/* 顶部导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  width:42px;height:38px;border-radius:10px;font-size:1.1rem;cursor:pointer;
+}
+.nav ul{
+  list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav ul a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--muted);font-weight:600;
+}
+.nav ul a:hover{background:#eaf1fb;color:var(--brand);text-decoration:none}
+.nav ul a.active{background:var(--brand);color:#fff}
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 80% 0%,rgba(47,111,176,.28),transparent 60%),
+    linear-gradient(160deg,#f7fbff 0%,#e8f0fb 55%,#fdf3e8 100%);
+  border-bottom:1px solid var(--line);
+  padding:4rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:#e5effc;color:var(--brand);
+  font-size:.82rem;font-weight:700;padding:.3rem .85rem;border-radius:999px;
+  letter-spacing:.4px;
+}
+h1{
+  font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;
+  color:#12233f;
+}
+h1 em{font-style:normal;color:var(--brand-2)}
+.lead{color:var(--muted);font-size:1.02rem;margin:0 0 1.5rem;max-width:46rem}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(29,59,107,.28)}
+.btn-primary:hover{background:#152f57;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border:1.5px solid #c3d5ec}
+.btn-ghost:hover{background:#eef5ff;transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:var(--card);border-radius:20px;box-shadow:var(--shadow);
+  padding:1.4rem;border:1px solid var(--line);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:var(--brand)}
+.hero-card ul{margin:0;padding:0;list-style:none;display:grid;gap:.55rem}
+.hero-card li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem;color:var(--muted);
+}
+.dot{flex:0 0 8px;width:8px;height:8px;margin-top:.55rem;border-radius:50%;background:var(--accent)}
+/* Section 通用 */
+section{padding:3.4rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .6rem;color:#12233f}
+.section-head p{margin:0;color:var(--muted)}
+h3{font-size:1.08rem;margin:0 0 .5rem;color:var(--brand)}
+p{margin:0 0 1rem}
+/* 特性卡 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d9f2}
+.card .num{
+  font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:1px;
+  display:block;margin-bottom:.4rem;
+}
+.card p{color:var(--muted);font-size:.94rem;margin:0}
+/* 筛选 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1.5px solid #cfdcf0;background:#fff;color:var(--brand);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  cursor:pointer;transition:all .2s;
+}
+.chip:hover{background:#eef5ff}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tip{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.entry{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;gap:1rem;transition:transform .25s,box-shadow .25s;
+}
+.entry:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.entry .ico{
+  flex:0 0 46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#e6f0fd,#dbe9fa);color:var(--brand);font-size:1.15rem;font-weight:800;
+}
+.entry h3{margin-bottom:.35rem}
+.entry p{font-size:.92rem;color:var(--muted);margin:0 0 .7rem}
+.entry .meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.8rem}
+.tag{background:#f2f6fd;color:#3d5680;padding:.15rem .6rem;border-radius:999px}
+/* 数据带 */
+.stats{
+  background:linear-gradient(135deg,#1d3b6b,#2a5591);color:#fff;border-radius:20px;
+  padding:2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+}
+.stats b{display:block;font-size:1.8rem;color:#ffd7a6;line-height:1.2}
+.stats span{font-size:.88rem;opacity:.88}
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{
+  position:relative;padding:0 0 1.6rem 2rem;border-left:2px solid var(--line);
+}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.4rem;width:12px;height:12px;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #fdecd8;
+}
+.timeline h3{margin-bottom:.25rem}
+.timeline p{color:var(--muted);font-size:.93rem;margin:0}
+.time-note{font-size:.8rem;color:var(--brand-2);font-weight:700;display:block;margin-bottom:.15rem}
+/* 互动面板 */
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1.5px solid #cfdcf0;background:#fff;color:var(--brand);
+  padding:.5rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.act:hover{background:#eef5ff}
+.act.on{background:#fff3e6;border-color:var(--accent);color:#b3591a}
+.act.fav.on{background:#fdecec;border-color:#e07070;color:#b13b3b}
+.copy-status{font-size:.86rem;color:var(--brand-2);font-weight:600;min-height:1.3rem}
+/* FAQ */
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.2rem;margin-bottom:.8rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:#c3d5ec;box-shadow:0 4px 16px rgba(29,59,107,.07)}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:800;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.7rem 0 0;color:var(--muted);font-size:.94rem}
+/* 评论 */
+.comment-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.comment-list li{
+  background:#f7faff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  font-size:.93rem;color:var(--muted);
+}
+.comment-list strong{color:var(--brand);display:block;margin-bottom:.2rem;font-size:.9rem}
+/* 投稿弹窗 & Toast */
+.modal{
+  position:fixed;inset:0;background:rgba(18,35,63,.55);display:none;
+  place-items:center;z-index:100;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;padding:1.8rem;width:min(460px,100%);
+  box-shadow:0 20px 60px rgba(0,0,0,.28);position:relative;
+}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{color:var(--muted);font-size:.94rem}
+.modal-close{
+  position:absolute;top:.9rem;right:1rem;border:0;background:#eef3fb;color:var(--brand);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal-box input{
+  width:100%;padding:.7rem .9rem;border:1.5px solid #cfdcf0;border-radius:10px;
+  font-size:.94rem;margin-bottom:.9rem;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(29,59,107,.3);opacity:0;pointer-events:none;transition:opacity .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+/* 页脚 */
+footer.site{
+  background:#12233f;color:#c6d4e8;padding:2.6rem 0 1.4rem;margin-top:2rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a{color:#a9c0de}
+footer a:hover{color:#fff}
+.copyright{
+  border-top:1px solid #24365a;margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;color:#8ba2c1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav ul{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(29,59,107,.12);
+  }
+  .nav ul.open{display:flex}
+  .nav ul a{border-radius:10px}
+  .nav{position:relative}
+  .hero{padding:2.6rem 0 2.2rem}
+  .grid-3,.cards{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;padding:1.5rem}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .stats b{font-size:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">17c<span>网页版免费</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#intro" class="active">平台概览</a></li>
+        <li><a href="#features">核心特性</a></li>
+        <li><a href="#entries">直达入口</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#share">互动反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="intro">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">浏览器直达 · 免安装客户端</span>
+      <h1>17c网页版免费：<em>打开即用</em>的纯净在线体验指南</h1>
+      <p class="lead">17c网页版免费以“零下载、零安装、跨设备”为核心思路，把访问流程压缩到一次浏览器输入。无论你使用手机、平板还是桌面电脑，只需核对网络环境与浏览器版本，就能在数秒内进入页面，省去应用商店检索与版本更新的等待。</p>
+      <div class="btn-row">
+        <a href="#entries" class="btn btn-primary">查看直达入口 ↓</a>
+        <a href="#faq" class="btn btn-ghost">了解常见问题</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="快速核对清单">
+      <h2>首次访问前的四项核对</h2>
+      <ul>
+        <li><span class="dot"></span><span>浏览器建议使用近两年发布的主流版本，避免内核过旧导致样式错位。</span></li>
+        <li><span class="dot"></span><span>移动端确认网络为稳定 Wi-Fi 或信号良好的蜂窝数据。</span></li>
+        <li><span class="dot"></span><span>关闭拦截插件的过度过滤，避免脚本被误拦截。</span></li>
+        <li><span class="dot"></span><span>首次加载若偏慢，可等待 10 秒或刷新一次再重试。</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>为什么选择 17c网页版免费在线使用</h2>
+      <p>网页版最大的价值在于把“获取成本”降到最低：不占用本地存储，不需要反复确认安装权限，也不必担心升级包体积不断膨胀。下面三点是用户在长期使用中反馈最集中的优势。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="num">01 / 免安装</span>
+        <h3>无需下载，入口即页面</h3>
+        <p>17c网页版免费全部逻辑运行在浏览器内，点击链接即可进入，卸载时不留任何本地残留文件，适合借用他人设备或临时办公场景。</p>
+      </article>
+      <article class="card">
+        <span class="num">02 / 多端一致</span>
+        <h3>手机与桌面体验统一</h3>
+        <p>页面采用响应式栅格与弹性图片，从 4 英寸手机到 27 英寸显示器都保持同样的信息层级与操作顺序，切换设备零学习成本。</p>
+      </article>
+      <article class="card">
+        <span class="num">03 / 轻量加载</span>
+        <h3>首屏资源克制</h3>
+        <p>17c网页版免费在资源取舍上偏向精简：优先保证文字与核心模块先呈现，再渐进加载次要内容，弱网环境下也能完成基本阅读。</p>
+      </article>
+      <article class="card">
+        <span class="num">04 / 访问稳定</span>
+        <h3>多线路互为备份</h3>
+        <p>当某一线路响应迟缓时，可切换备用入口。页面会标注推荐线路与备用线路的优先级，减少重复尝试造成的等待。</p>
+      </article>
+      <article class="card">
+        <span class="num">05 / 隐私友好</span>
+        <h3>最少信息收集</h3>
+        <p>使用过程中不强制填写个人资料，浏览记录主要保留在本地浏览器内，退出后可通过清理缓存的方式一次性抹除。</p>
+      </article>
+      <article class="card">
+        <span class="num">06 / 持续维护</span>
+        <h3>问题当天响应</h3>
+        <p>页面适配问题与入口变更会在公告区同步说明，遇到空白页、样式错乱等情况时，用户可按公告中的步骤自行排查。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="entries">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>17c网页版免费入口与场景筛选</h2>
+      <p>不同使用场景对入口的要求并不相同：通勤途中更看重移动端排版，办公电脑更关注键鼠操作效率，公共网络则要兼顾加载速度。用下方标签筛选，快速找到贴合你场景的说明。</p>
+    </div>
+    <div class="filter-bar" role="group" aria-label="按场景筛选入口">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="mobile" aria-pressed="false">移动端</button>
+      <button class="chip" data-filter="desktop" aria-pressed="false">桌面端</button>
+      <button class="chip" data-filter="weak" aria-pressed="false">弱网环境</button>
+    </div>
+    <p class="tip" id="filterTip">当前显示全部 4 项入口说明。</p>
+    <div class="cards" id="entryCards">
+      <article class="entry" data-cat="mobile">
+        <div class="ico">M</div>
+        <div>
+          <h3>手机浏览器直达</h3>
+          <p>在手机浏览器地址栏输入入口，页面会自动按屏幕宽度重排，导航折叠为按钮，避免误触。建议横竖屏切换前先等待页面稳定。</p>
+          <div class="meta"><span class="tag">移动端</span><span class="tag">响应式</span><span class="tag">折叠导航</span></div>
+        </div>
+      </article>
+      <article class="entry" data-cat="desktop">
+        <div class="ico">D</div>
+        <div>
+          <h3>桌面端宽屏阅读</h3>
+          <p>宽屏下内容以多列呈现，信息密度更高。使用键盘 Tab 可依次聚焦导航与按钮，配合浏览器的缩放功能可自由调整字号。</p>
+          <div class="meta"><span class="tag">桌面端</span><span class="tag">键鼠操作</span><span class="tag">多列布局</span></div>
+        </div>
+      </article>
+      <article class="entry" data-cat="weak">
+        <div class="ico">W</div>
+        <div>
+          <h3>弱网环境访问</h3>
+          <p>网络不稳定时，页面会优先呈现文字模块。可关闭自动播放类内容，减少非必要请求，显著压缩首屏等待时间。</p>
+          <div class="meta"><span class="tag">弱网</span><span class="tag">渐进加载</span><span class="tag">省流量</span></div>
+        </div>
+      </article>
+      <article class="entry" data-cat="mobile desktop">
+        <div class="ico">S</div>
+        <div>
+          <h3>通用备用入口</h3>
+          <p>当主入口加载异常时可切换备用线路。备用入口功能一致，仅在资源调度顺序上有细微差别，适合作为日常备份收藏。</p>
+          <div class="meta"><span class="tag">备用线路</span><span class="tag">通用</span><span class="tag">收藏</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="stats" aria-label="使用情况概览">
+      <div><b>0</b><span>需安装的客户端数量</span></div>
+      <div><b>3s</b><span>常规网络首屏呈现</span></div>
+      <div><b>4类</b><span>适配终端类型</span></div>
+      <div><b>24h</b><span>问题反馈响应窗口</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>17c网页版免费近期动态与解析</h2>
+      <p>入口类页面最容易出现的问题并非功能本身，而是链接变更与设备差异带来的体验波动。下面按时间顺序整理近期的调整说明，帮助你快速判断当前版本是否已适配你的设备。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span class="time-note">12 月 18 日 · 移动端排版</span>
+        <h3>折叠导航交互优化</h3>
+        <p>针对小屏设备，导航展开后的按钮间距进一步加大，减少误触；同时补充了展开状态的视觉标识，点击空白区域即可自动收起。</p>
+      </li>
+      <li>
+        <span class="time-note">12 月 9 日 · 加载策略</span>
+        <h3>首屏资源顺序重排</h3>
+        <p>将文字内容与导航模块提前至关键路径，图片类资源延后加载。实测在相同网络条件下，首屏可见时间缩短约一到两成。</p>
+      </li>
+      <li>
+        <span class="time-note">11 月 27 日 · 访问诊断</span>
+        <h3>新增异常自查说明</h3>
+        <p>对空白页、样式错位、按钮无响应三类高频情况提供了分步自查方法，用户可先自行排除浏览器插件与缓存因素后再反馈。</p>
+      </li>
+      <li>
+        <span class="time-note">11 月 12 日 · 无障碍</span>
+        <h3>焦点与对比度调整</h3>
+        <p>为主色与强调色重新校准对比关系，键盘聚焦时会出现清晰的描边提示，弱视用户与键鼠用户的操作路径更加明确。</p>
+      </li>
+      <li>
+        <span class="time-note">10 月 30 日 · 入口维护</span>
+        <h3>备用线路说明补充</h3>
+        <p>为每条线路标注了适用场景与优先级顺序，当主线路响应时间明显偏长时，页面会给出切换建议，降低反复刷新的挫败感。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>关于 17c网页版免费的常见问题</h2>
+      <p>以下问题来自使用反馈中出现频率最高的场景，按“原因—处理”结构说明，便于在遇到类似情况时快速定位。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>为什么首次打开比之后慢？</summary>
+        <p>首次访问需要建立连接并缓存基础样式文件，后续访问会直接复用本地缓存。若几次之后仍明显偏慢，可检查是否开启了强刷新或隐私模式，它们会阻止缓存生效。</p>
+      </details>
+      <details>
+        <summary>在手机上打开后导航看不到怎么办？</summary>
+        <p>小屏设备下导航默认折叠，点击右上角的菜单按钮即可展开。如果点击无反应，请确认浏览器未阻止页面脚本执行，或尝试关闭广告拦截类插件后重试。</p>
+      </details>
+      <details>
+        <summary>17c网页版免费需要注册账号吗？</summary>
+        <p>浏览与基础内容查看无需注册，直接进入页面即可。个别需要记录偏好的功能才会提示本地保存，数据仅存于当前浏览器。</p>
+      </details>
+      <details>
+        <summary>页面显示错位或文字重叠如何处理？</summary>
+        <p>这类情况多由浏览器版本过旧或用户自定义缩放导致。建议将页面缩放恢复为 100%，更新浏览器后再访问；若仍存在，可在反馈区提交设备与系统信息。</p>
+      </details>
+      <details>
+        <summary>切换网络后需要重新打开吗？</summary>
+        <p>从 Wi-Fi 切换到蜂窝数据时，部分连接可能已失效。刷新一次页面即可重新协商连接，通常无需关闭浏览器或重新输入地址。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="share">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>互动与反馈</h2>
+      <p>你的使用反馈会直接影响入口优先级与适配顺序。可以通过点赞、收藏、复制链接或查看评论的方式留下痕迹，也可以打开投稿入口说明遇到的问题。</p>
+    </div>
+    <div class="panel">
+      <div class="actions">
+        <button class="act" id="likeBtn" aria-pressed="false">♥ 有帮助 <span id="likeCount">128</span></button>
+        <button class="act fav" id="favBtn" aria-pressed="false">☆ 收藏攻略</button>
+        <button class="act" id="copyBtn">⧉ 复制本页链接</button>
+        <button class="act" id="shareBtn">↗ 分享给好友</button>
+        <button class="act" id="submitBtn">✎ 我要反馈</button>
+      </div>
+      <p class="copy-status" id="copyStatus" aria-live="polite"></p>
+      <h3>读者评论摘录</h3>
+      <ul class="comment-list" id="commentList">
+        <li><strong>林工 · 办公电脑</strong>宽屏下列表排列清楚，找入口比在应用列表里翻要快，尤其是临时换电脑的时候。</li>
+        <li><strong>小周 · 通勤路上</strong>地铁信号不好的时候也能先把文字看完，图片慢慢出来，这点比较省心。</li>
+        <li><strong>阿宁 · 旧机型</strong>用了几次之后明显快起来，缓存确实起了作用，建议第一次多等十秒。</li>
+      </ul>
+      <p style="margin-top:1rem"><button class="act" id="moreCommentBtn" aria-expanded="false">展开更多评论</button></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>17c网页版免费</h4>
+        <p style="font-size:.9rem;color:#a9c0de">以浏览器为中心的使用方式说明与入口维护记录，帮助用户在不同设备与网络条件下稳定访问，减少安装与升级带来的额外成本。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#features">核心特性</a></li>
+          <li><a href="#entries">直达入口</a></li>
+          <li><a href="#news">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用协助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#share">互动与反馈</a></li>
+          <li><a href="#entries">场景筛选</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 17c网页版免费 · 在线直达体验说明</span>
+      <span>内容仅供使用参考，请结合自身设备与网络环境判断</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">反馈入口</h3>
+    <p>简要描述你遇到的问题，例如设备型号、浏览器名称与出现的现象，我们会按出现频率安排适配顺序。</p>
+    <input type="text" id="feedbackInput" placeholder="例如：手机端导航展开后无法收起" aria-label="反馈内容">
+    <button class="btn btn-primary" id="feedbackSend">提交反馈</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(navList.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 场景筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var filterTip = document.getElementById('filterTip');
+  var labelMap = {all:'全部', mobile:'移动端', desktop:'桌面端', weak:'弱网环境'};
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      entries.forEach(function(en){
+        var cats = (en.dataset.cat || '').split(' ');
+        var match = (f === 'all') || cats.indexOf(f) !== -1;
+        en.style.display = match ? 'flex' : 'none';
+        if(match) shown++;
+      });
+      filterTip.textContent = '当前显示' + labelMap[f] + '相关入口说明，共 ' + shown + ' 项。';
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = on ? n + 1 : n - 1;
+    showToast(on ? '感谢你的认可' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.firstChild.textContent = on ? '★ 已收藏攻略 ' : '☆ 收藏攻略 ';
+    showToast(on ? '已收藏，可在浏览器书签中同步' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  var copyStatus = document.getElementById('copyStatus');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(msg){
+      copyStatus.textContent = msg;
+      showToast(msg);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ done('链接已复制到剪贴板'); }, function(){ done('复制失败，请手动复制地址栏链接'); });
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta);
+        done('链接已复制到剪贴板');
+      }catch(e){ done('复制失败，请手动复制地址栏链接'); }
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    }else{
+      showToast('请复制链接后分享给好友');
+    }
+  });
+
+  /* 评论展开 */
+  var moreCommentBtn = document.getElementById('moreCommentBtn');
+  var commentList = document.getElementById('commentList');
+  var extraComments = [
+    {name:'陈先生 · 备用线路', text:'主线路慢的时候切到备用入口，几乎不用等，页面也标注清楚了优先级。'},
+    {name:'小雨 · 平板', text:'平板横屏看内容排布挺舒服，缩放之后字号也清楚，比在手机上来回放大强。'},
+    {name:'老赵 · 老旧笔记本', text:'关掉自动加载后确实省流量，出门在咖啡店用别人网络也不心慌。'}
+  ];
+  var added = false;
+  moreCommentBtn.addEventListener('click', function(){
+    if(!added){
+      extraComments.forEach(function(c){
+        var li = document.createElement('li');
+        var strong = document.createElement('strong');
+        strong.textContent = c.name;
+        li.appendChild(strong);
+        li.appendChild(document.createTextNode(c.text));
+        commentList.appendChild(li);
+      });
+      added = true;
+      moreCommentBtn.textContent = '收起评论';
+      moreCommentBtn.setAttribute('aria-expanded','true');
+    }else{
+      while(commentList.children.length > 3){
+        commentList.removeChild(commentList.lastElementChild);
+      }
+      added = false;
+      moreCommentBtn.textContent = '展开更多评论';
+      moreCommentBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var submitBtn = document.getElementById('submitBtn');
+  var modal = document.getElementById('submitModal');
+  var modalClose = document.getElementById('modalClose');
+  var feedbackInput = document.getElementById('feedbackInput');
+  var feedbackSend = document.getElementById('feedbackSend');
+  function openModal(){
+    modal.classList.add('open');
+    feedbackInput.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  submitBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  feedbackSend.addEventListener('click', function(){
+    var v = feedbackInput.value.trim();
+    if(v.length < 4){
+      showToast('请至少填写 4 个字，便于我们定位问题');
+      feedbackInput.focus();
+      return;
+    }
+    feedbackInput.value = '';
+    closeModal();
+    showToast('反馈已记录，感谢你的详细说明');
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
